@@ -35,5 +35,23 @@ It detects vehicle presence using an HC-SR04 ultrasonic sensor and displays the 
 ## Simulation
 Developed and tested using Wokwi.
 
+## Wokwi Simulation
+
+Try the project simulation here:
+
+[Open Smart Parking Simulation](https://wokwi.com/projects/482486636373695489)
+
+## Project Output
+
+### Vehicle Detected
+- Distance: 10 cm
+- LCD: OCCUPIED
+- Red LED: ON
+
+### Parking Available
+- Distance: 30 cm
+- LCD: AVAILABLE
+- Green LED: ON
+
 ## Author
 Shalini M K
